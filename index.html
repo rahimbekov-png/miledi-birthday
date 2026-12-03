@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Для моей Миледи — с днём рождения</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Экран 1: Конверт -->
+  <section class="envelope-screen" id="envelopeScreen" aria-label="Конверт">
+    <div class="envelope-box" id="envelopeBox" role="button" tabindex="0" aria-label="Открыть конверт">
+      <div class="envelope-body">
+        <div class="envelope-flap"></div>
+        <div class="envelope-pocket"></div>
+        <div class="envelope-address">
+          <span class="envelope-label">Для тебя</span>
+          <strong class="envelope-recipient">Миледи</strong>
+        </div>
+        <div class="envelope-seal">❤️</div>
+      </div>
+    </div>
+    <p class="envelope-hint">Нажми на конверт, чтобы открыть</p>
+  </section>
+
+  <!-- Экран 2: Письмо -->
+  <section class="letter-screen hidden" id="letterScreen" aria-label="Письмо">
+    <article class="letter-card">
+      <div class="letter-content" id="letterContent"></div>
+      <div class="letter-actions">
+        <button type="button" class="enter-btn" id="enterSiteBtn">
+          Открыть дальше
+        </button>
+      </div>
+    </article>
+  </section>
+
+  <!-- Экран 3: Основная страница -->
+  <main class="main-site hidden" id="mainSite">
+    <section class="section-block" aria-label="Фотографии">
+      <h2 class="section-title">Моменты</h2>
+      <div class="gallery-grid" id="gallery"></div>
+    </section>
+
+    <section class="section-block" aria-label="Плейлист">
+      <h2 class="section-title">Музыка</h2>
+      <div class="playlist-box">
+        <div class="track-list" id="playlist"></div>
+        <audio class="audio-player" id="audioPlayer" controls preload="metadata"></audio>
+      </div>
+    </section>
+
+    <section class="section-block special-section" aria-label="То, что делает тебя особенной">
+      <p class="section-eyebrow">Немного о тебе</p>
+      <h2 class="section-title">То, что делает тебя особенной</h2>
+      <div class="traits-grid">
+        <article class="trait-card">
+          <h3>Облака и красивое небо</h3>
+          <p>Умение замечать простые моменты и останавливаться ради красивого вида.</p>
+        </article>
+        <article class="trait-card">
+          <h3>Котики и милые мелочи</h3>
+          <p>Тёплое отношение ко всему живому и к тем деталям, которые делают день уютнее.</p>
+        </article>
+        <article class="trait-card">
+          <h3>Творчество, аниме и игры</h3>
+          <p>Свой мир, живое воображение и настроение, которое сразу чувствуется.</p>
+        </article>
+        <article class="trait-card">
+          <h3>Мечта увидеть весь мир</h3>
+          <p>Любопытство к новым дорогам, поездкам и впечатлениям.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-block personal-note-section" id="personalNoteSection" aria-label="От меня">
+      <div class="personal-note-card">
+        <div class="personal-note-content" id="personalNoteContent"></div>
+      </div>
+    </section>
+
+    <section class="section-block cake-section" id="cakeSection" aria-label="Тортик">
+      <div class="cake-trigger-wrap" id="cakeTriggerWrap">
+        <button type="button" class="enter-btn cake-reveal-btn" id="revealCakeBtn">
+          Задуть свечки
+        </button>
+      </div>
+
+      <div class="cake-stage hidden" id="cakeStage">
+        <p class="cake-subtext">Если тебе понравилось, загадай желание и задувай свечки.</p>
+
+        <div class="cake-visual" id="cakeVisual">
+          <div class="cake-candles" id="cakeCandles">
+            <div class="candle">
+              <span class="flame"></span>
+            </div>
+            <div class="candle tall">
+              <span class="flame"></span>
+            </div>
+            <div class="candle">
+              <span class="flame"></span>
+            </div>
+          </div>
+
+          <div class="cake-body">
+            <div class="cake-icing"></div>
+            <div class="cake-stripe"></div>
+            <div class="cake-plate"></div>
+          </div>
+        </div>
+
+        <p class="cake-wish-result hidden" id="cakeWishResult">
+          Пусть желание сбудется, Миледи ❤️
+        </p>
+
+        <button type="button" class="enter-btn cake-blow-btn" id="blowCandlesBtn">
+          Задуть свечи
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
